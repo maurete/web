@@ -114,6 +114,10 @@ a:hover {
 .avatar {
   padding-top: 5%;
 }
+.avatar img {
+  width: 160px;
+  height: 160px;
+}
 .blog-post{
   padding-top: 15px;
 }
