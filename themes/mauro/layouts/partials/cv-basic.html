@@ -1,6 +1,10 @@
 <header class="three columns cv-basic">
-  <img src="{{ .Sites.First.BaseURL }}img/{{ .Site.Params.avatar }}" class="me">
+  <img src="{{ .Sites.First.BaseURL }}img/{{ .Site.Params.avatar }}" class="me" alt="{{ .Site.Params.author }}">
   <h1>{{ .Site.Params.author }}</h1>
+  {{ $lang := .Site.Language.Lang }}
+  <p class="no-print">
+    <a href="#" class="pdf-link" onclick="window.print(); return false;"><i class="fa fa-file-pdf-o"></i> {{ if eq $lang "es" }}Descargar PDF{{ else if eq $lang "fr" }}Télécharger en PDF{{ else }}Download PDF{{ end }}</a>
+  </p>
   <p>
     {{ with .Site.Params.cv.tel_full }}
     <a href="tel:{{ . }}">{{ .Site.Params.cv.tel }}</a>

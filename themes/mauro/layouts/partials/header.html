@@ -1,27 +1,22 @@
 <div class="container">
-<nav class="navbar navbar-expand-lg navbar-light">
-  <a class="navbar-brand" href="{{ .Site.BaseURL }}"><i class="fa fa-home"></i></a>
-  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-collapse" aria-controls="navbarToggler" aria-expanded="false" aria-label="Toggle navigation">
-    <span class="navbar-toggler-icon"></span>
-  </button>
-  <div class="collapse navbar-collapse" id="navbar-collapse" role="navigation">
-    <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
-      {{ if .Site.Menus.main }}
-      {{ range sort .Site.Menus.main }}
-      <li class="nav-item"><a class="nav-link" href="{{ .URL }}">{{ .Name | upper }}</a></li>
-      {{ end }}
-      {{ end }}
-    </ul>
-    {{ if .IsTranslated }}
-    <ul class="navbar-nav my-2 my-lg-0">
-      {{ $currLang := .Language.Lang }}
-      {{ range .AllTranslations }}
-      <li class="nav-item">
-        <a class="nav-link {{if eq .Language.Lang $currLang }}active{{ end }}" href="{{ .Permalink }}">{{ .Language.Lang }}</a>
-      </li>
-      {{ end }}
-    </ul>
+<nav class="navbar navbar-expand navbar-light">
+  <a class="navbar-brand" href="{{ .Site.BaseURL }}" aria-label="Home"><i class="fa fa-home"></i></a>
+  <ul class="navbar-nav mr-auto">
+    {{ if .Site.Menus.main }}
+    {{ range sort .Site.Menus.main }}
+    <li class="nav-item"><a class="nav-link" href="{{ .URL }}">{{ .Name | upper }}</a></li>
     {{ end }}
-  </div>
+    {{ end }}
+  </ul>
+  {{ if .IsTranslated }}
+  <ul class="navbar-nav">
+    {{ $currLang := .Language.Lang }}
+    {{ range .AllTranslations }}
+    <li class="nav-item">
+      <a class="nav-link {{if eq .Language.Lang $currLang }}active{{ end }}" href="{{ .Permalink }}" hreflang="{{ .Language.Lang }}">{{ .Language.Lang }}</a>
+    </li>
+    {{ end }}
+  </ul>
+  {{ end }}
 </nav>
 </div>
