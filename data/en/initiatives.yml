@@ -7,3 +7,11 @@ source:
     description:
       Scholarship awarded as part of the "Emerging Leaders in the
       Americas Program" (ELAP) from the Government of Canada.
+
+  - title: Self-hosted platform (mau.ro)
+    place: Personal project
+    date: 2026
+    description:
+      Single-node k3s cluster running mail (Stalwart, with S3 storage and OpenLDAP), Gitea and Vaultwarden.
+      Traefik handles TLS (ACME DNS-01), Tailscale handles access, and every workload is a Helm release.
+      Migrated from Docker Compose, with written runbooks.

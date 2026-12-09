@@ -1,4 +1,10 @@
 content:
-  - DevOps Engineer with experience in AWS Cloud Infrastructure, Release Engineering, and Linux System Administration.
-    Currently focused on automation with CI/CD pipelines and Infrastructure as Code.
-    Excellent communication skills and experience working with Dev teams enabling them to publish better software, faster.
+  - DevOps Technical Leader with 14 years running production infrastructure, the last 3.5 on Kubernetes for a real-time telephony platform.
+    At Layer7.mx I lead a 4-person team that owns a distributed VoIP stack (Freeswitch, an Erlang backend, Redis, ProxySQL) on IBM Cloud Kubernetes Service.
+  - I moved that platform from bare metal to Kubernetes, then made it self-service with ArgoCD, SSO with Teleport, and observable with Datadog, Splunk and OpenSearch.
+    I also introduced formal incident response with RCAs.
+  - Before that, I led SOC 2 Type II and a move from one AWS account to a multi-account organization at Code Power.
+    Earlier I spent 9 years running a 35,000-user university's infrastructure.
+  - I decide what to fix from data, using metrics, incident RCAs and cost per unit of capacity.
+    That's how the Kubernetes migration became our cheapest cluster.
+    I'm looking for SRE and Platform Engineering roles, and I work in Spanish, English and French.

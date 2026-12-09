@@ -2,70 +2,56 @@
 name: Employment
 source:
 
-  - prof: Sr. DevOps Engineer
-    place: Code Power, Puero Rico (remote)
-    time: 2021-present
+  - prof: DevOps Technical Leader
+    place: Layer7.mx, Mexico (remote)
+    time: Aug 2025 - present
     description: |
-      Current project:
-      * Principal engineer in SOC 2 type II implementation for securing the AWS infrastructure.
-      * Fully automated infrastructure management using Terraform and GitHub Actions.
+      * Lead the DevOps/Infra team of 4 people, owning infrastructure for a distributed VoIP platform (Freeswitch, an Erlang distributed backend, Redis, ProxySQL) on IBM Cloud Kubernetes Service.
+      * Evolved the Kubernetes platform to make it more elastic and fault-tolerant.
+      * Set up ArgoCD for self-service, GitOps deployments across the entire Kubernetes fleet.
+      * Replaced legacy bastions with SSO-based access to clusters and hosts using Teleport, with finer-grained access to resources.
+      * Built observability and alerting with Datadog, and a logging architecture with FluentBit, Splunk and OpenSearch, focused on reducing alert noise and improving MTTR.
+      * Rolled out formal incident response: investigation, RCA, and follow-up changes to infrastructure and procedures to prevent repeat incidents.
+      * Introduced AI-assisted operations: Claude integrations with Datadog, Jira and Notion for faster incident and project management.
+
+  - prof: Sr. DevOps Engineer
+    place: Layer7.mx, Mexico (remote)
+    time: Jun 2023 - Aug 2025
+    description: |
+      * Planned and led the migration of a bare-metal distributed telephony workload to production Kubernetes, including telephony services, backend, NFS provisioning for legacy shared volumes, ProxySQL and VoIPMonitor. It became the company's most cost-efficient cluster per unit of capacity.
+      * Introduced Terraform for infrastructure as code and Ansible for automated server operations.
+      * Containerized services and standardized monitoring agents and log forwarding across IBM Cloud Classic (SoftLayer) and AWS.
+
+  - prof: Sr. DevOps Engineer
+    place: Code Power, Puerto Rico (remote)
+    time: Mar 2021 - Jun 2023
+    description: |
+      * Principal engineer in the SOC 2 Type II implementation, hardening the AWS infrastructure.
+      * Automated infrastructure management using Terraform and GitHub Actions.
       * Access control with Teleport using SSO, via ephemeral instances automated with Terraform.
-      * In charge of managing AWS, CloudFlare, FusionAuth, Sendgrid and Metabase infrastructure.
-      * Principal engineer in transition from single-account AWS to purpose-specific multi-account organization.
+      * Owned AWS, Cloudflare, FusionAuth, SendGrid and Metabase infrastructure.
+      * Led the transition from a single AWS account to a purpose-specific multi-account organization.
+      * Earlier: ran serverless Node.js infrastructure on AWS, containerized legacy PHP apps onto Amazon ECS, and moved CI from Bitbucket to CircleCI.
 
-      Previously:
-      * Managed AWS cloud infrastructure to support Serverless apps written in Node.js.
-      * Fully automated infrastructure management with Terraform and CircleCI pipelines.
-      * Containerization of legacy PHP apps into Amazon ECS.
-      * Built CircleCI pipelines for testing, building and deploys. Pipeline migration from BitBucket to CircleCI.
+  - prof: Cloud Architect / DevOps Engineer
+    place: Freelance, USA (remote)
+    time: Oct 2020 - Dec 2022
+    description: |
+      * Designed the AWS infrastructure backend for a mobile role-playing game (Python and Prolog APIs), fully in Terragrunt and Terraform.
+      * Built immutable-image pipelines (Docker, Packer AMIs) and automated deploys.
 
-  - prof: AWS Cloud Infrastructure and Release Automation Engineer
-    place: Mobile gaming startup, USA (remote)
-    time: 2020-2022
-    description:
-      AWS (Amazon) cloud infrastructure architect for the backend of a
-      role-based mobile game. The backend comprises API services written in
-      Python and Prolog. My mission was to ensure the reliability and scalability of the
-      backend infrastructure. I also built pipelines for creating Docker images and deploying them.
-      All of the infrastructure was written and managed as Terragrunt/Terraform code.
-
-  - prof: DevOps Engineer / System Administrator
-    place: Universidad Nacional del Litoral (Rectorate), Santa Fe, Argentina
-    time: 2012-2021
-    description:
-      Part of the core infrastructure team managing services for the
-      whole campus serving 35k students, staff, and the general
-      public. Administration of a virtual environment with ~400
-      virtul instances on-premises. Set up many network services from LDAP
-      directory, mail server to the web frontends. Principal engineer in transition
-      to writing configuration as code. Lead the transition to an agile Git development workflow for Dev teams
-      including feature branches and CI/CD pipelines using GitLab.
-
-  - prof: DevOps Engineer
-    place: 4r Soluciones S.R.L., Santa Fe, Argentina
-    time: 2019-2020
-    description:
-      My goal was building a reliable delivery process. The solution
-      included the containerization of software to achieve uniformity
-      between environments. I also did training of the dev teams with
-      the aim of generating a common git culture and an ability to
-      implement new pipelines and tweak existing ones.
-
-  - prof: PHP Programming Teacher
-    place: Facultad de Ingeniería y Ciencias Hídricas - UNL, Santa Fe,
-           Argentina
-    time: 2014
-    description:
-      Applied programming course using the Symfony PHP framework.
-      Subjects included version control systems, MVC pattern,
-      routing, templating, controllers, and deployment of a PHP
-      application.
-
-  - prof: IT support
+  - prof: DevOps Engineer / Linux Sysadmin
     place: Universidad Nacional del Litoral, Santa Fe, Argentina
-    time: 2008 to 2011
-    description:
-      Here's where it all started! My work was dealing with end-user
-      problems in GNU/Linux and Windows workstations. Our biggest
-      challenge was the migration of the whole bunch of Windows users
-      to GNU/Linux.
+    time: Mar 2012 - Mar 2021
+    description: |
+      * Core infrastructure team for 35,000 students and staff, running ~400 on-premises VMs.
+      * Led the move to configuration as code with Ansible, and to GitLab CI/CD with feature-branch workflows.
+      * Ran highly available services with Consul and Traefik, plus LDAP, mail and web front ends.
+
+  - prof: Earlier roles
+    place: Santa Fe, Argentina
+    time: 2008 - 2020
+    description: |
+      * Build & Release Engineer, 4r Soluciones (2019-2020): designed a pipeline-based build, analysis and deploy workflow (Bitbucket Pipelines, SonarQube, Docker staging, private registry) for React, Vue, WordPress, Symfony and Laravel teams.
+      * PHP/Symfony instructor, FICH-UNL (2014).
+      * IT support, Universidad Nacional del Litoral (2008-2011).
