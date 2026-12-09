@@ -1,4 +1,10 @@
-@import url('https://rsms.me/inter/inter.css');
+@font-face {
+  font-family: 'Inter var';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../fonts/inter-var-latin.woff2') format('woff2-variations'), url('../fonts/inter-var-latin.woff2') format('woff2');
+}
 
 /* Main page with stikky-footer */
 html, body {
@@ -10,7 +16,7 @@ html, body {
 
 @supports (font-variation-settings: normal) {
     html, body {
-	font-family: 'Inter var', font-family: Inter, -apple-system, system-ui, BlinkMacSystemFont, 'Source Sans Pro', sans-serif;
+	font-family: 'Inter var', Inter, -apple-system, system-ui, BlinkMacSystemFont, 'Source Sans Pro', sans-serif;
     }
 }
 /* Wrapper for page content to push down footer */
@@ -49,10 +55,10 @@ margin-bottom: .5rem;
   margin: 20px 0;
 }
 a {
-  color: #27A822;
+  color: #1E7F1A;
 }
 a:hover {
-  color: #267723;
+  color: #16611A;
 }
 .container p img, .img-responsive {
   display: block;
@@ -74,10 +80,10 @@ a:hover {
   font-size: 15px;
 }
 .panel-default h4 a, h5 a {
-  color: #27A822;
+  color: #1E7F1A;
 }
 .panel-default h4 a:hover, h5 a:hover {
-  color: #267723;
+  color: #16611A;
 }
 .panel{
   border-style: none;
@@ -118,6 +124,17 @@ a:hover {
   width: 200px;
   height: 200px;
 }
+#about .intro-title {
+  font-size: 1.75rem;
+  font-weight: 500;
+  margin-top: 1.5rem;
+  margin-bottom: .75rem;
+}
+#about .intro-line {
+  font-size: 1.25rem;
+  color: #444;
+  margin: .25rem 0;
+}
 .blog-post{
   padding-top: 15px;
 }
@@ -151,7 +168,7 @@ a:hover {
 	color: #6b6b6b;
 }
 div.footer{
-  /* border-bottom: 5px solid #27A822;; */
+  /* border-bottom: 5px solid #1E7F1A;; */
 }
 /* Set the fixed height of the footer here */
 /*.footer {

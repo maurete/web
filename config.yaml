@@ -31,7 +31,7 @@ languages:
 params:
   avatar: profile.png
   author: Mauro Torrez
-  description: Mauro Torrez's personal website
+  description: 'Mauro Torrez — DevOps Technical Leader, SRE & Platform Engineering. Kubernetes, Terraform, AWS. Based in Buenos Aires, Argentina.'
   # Custom assets can be linked with their paths relative to static/
   custom_css: []
   custom_js: []

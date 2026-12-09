@@ -6,7 +6,7 @@
     line-height: 21px;
     color: rgb(48, 48, 48);
     border-top: 5px solid #27a822;
-    border-bottom: 5px solid #27A822;
+    border-bottom: 5px solid #1E7F1A;
 }*/
 
 .vitae-container {
@@ -31,7 +31,7 @@ p, address {
 }
 
 header > h1, section > h1 {
-    color: #27A822;
+    color: #1E7F1A;
 }
 
 header > h1 {
@@ -242,7 +242,11 @@ em {
     /*     font-size: 12pt; */
     /* } */
 
-    footer {
-	display: none;
+    footer, nav, .no-print {
+	display: none !important;
     }
+}
+
+.pdf-link {
+    font-size: 0.9rem;
 }

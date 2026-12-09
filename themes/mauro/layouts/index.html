@@ -5,13 +5,16 @@
       <section id="about">
         <div class="container">
         <div class="avatar">
-          <img class="rounded-circle" src="{{ .Sites.First.BaseURL }}img/{{ .Site.Params.avatar }}" alt="Responsive image">
+          <img class="rounded-circle" src="{{ .Sites.First.BaseURL }}img/{{ .Site.Params.avatar }}" alt="{{ .Site.Params.author }}">
         </div>
-	{{ $site := .Site }}
 	{{ $data := index .Site.Data .Site.Language.Lang }}
 	{{ with $data.home }}
-	{{ range .content }}
-	<h3>{{ . | markdownify }}</h3>
+	{{ range $i, $line := .content }}
+	{{ if eq $i 0 }}
+	<h1 class="intro-title">{{ $line | markdownify }}</h1>
+	{{ else }}
+	<p class="intro-line">{{ $line | markdownify }}</p>
+	{{ end }}
 	{{ end }}
 	{{ end }}
         {{ partial "social.html" . }}
