@@ -1,36 +1,37 @@
 ---
 name: Skills and Languages
 content:
-  - title: DevOps and Continuous Delivery
+  - title: Containers & orchestration
     freeform:
-      Design pipelines for building, testing, and delivery of software.
-      Experience with GitHub Actions, CircleCI, GitLab, Drone, and BitBucket.
-      Excellent communication skills. Support for the Dev team.
-      Auxilliary pipeline tools (plugins, Docker images, etc).
-      Experience managing cloud infrastructure in AWS cloud and other vendors.
+      Kubernetes (IKS, k3s), Helm, ArgoCD, Docker, Amazon ECS.
 
-  - title: Site Reliability Engineering
+  - title: Infrastructure as Code
     freeform:
-      Fully automated management of Infrastructure using Terraform code and CI workflow.
-      Very good knowledge of IaC/CaC tools like Terraform, Terragrunt, Ansible.
-      Container/instance images with Docker and Packer.
-      Experience with observability tools like AWS CloudWatch, Datadog, Graylog, InfluxDB, Grafana, Zabbix.
-      # container orchestration with Kubernetes and Docker Swarm;
+      Terraform, Terragrunt, Ansible, Packer.
 
-  - title: System Administration
+  - title: Cloud
     freeform:
-      Experience in admministration of physical and virtual Linux-based servers, and local networks including switch and firewall management.
-      Experience managing of load lalancers, web, application servers, database, mail, and directory servers.
-      Proficient in Bash and Python scripting.
+      AWS (multi-account organizations, SOC 2), IBM Cloud / SoftLayer, Cloudflare.
 
-  # - title: Technologies
-  #   ranked:
-  #     - name: [Spanish]
-  #       stars: 5
-  #     - name: [Java, Python, PHP, Git]
-  #       stars: 4
-  #     - name: [HTML/CSS3, Javascript]
-  #       stars: 3
+  - title: Observability
+    freeform:
+      Datadog, Splunk, OpenSearch, FluentBit, Grafana, CloudWatch.
+
+  - title: Reliability
+    freeform:
+      Incident response, root cause analysis, alerting design.
+
+  - title: CI/CD & GitOps
+    freeform:
+      ArgoCD, GitHub Actions, GitLab CI, CircleCI.
+
+  - title: Security & access
+    freeform:
+      Teleport, SSO, IAM, SOC 2 Type II.
+
+  - title: Systems
+    freeform:
+      Linux, Freeswitch, Redis, ProxySQL, Traefik, Bash, Python.
 
   - title: Languages
     languages:
