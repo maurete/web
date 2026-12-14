@@ -1,42 +1,37 @@
 ---
 name: Compétences et langues
 content:
-  - title: Administration système
+  - title: Conteneurs et orchestration
     freeform:
-      Expérience en plusieurs aspects de la gestion des environnements
-      Linux - réseaux, serveurs et postes de travail ; mis en œuvre de
-      serveurs web et front end, serveurs d'application Java, bases
-      données, courriel, répertoires. Compétence en codage des scripts
-      Bash et Python.
+      Kubernetes (IKS, k3s), Helm, ArgoCD, Docker, Amazon ECS.
 
-  - title: Ingénierie de fiabilité
+  - title: Infrastructure as code
     freeform:
-      Création et gestion de l'infrastructure comme code utilisant
-      Terraform/Terragrunt, Ansible, et Vagrant ; infrastructure
-      immuable avec Docker et Packer ; récolte et agrégation des
-      journaux avec Graylog ; récolte des métriques logicielles et
-      rapports avec InfluxDB, Prometheus, Grafana et Zabbix.
-      # container orchestration with Kubernetes and Docker Swarm;
+      Terraform, Terragrunt, Ansible, Packer.
 
-  - title: DevOps et livraison continue
+  - title: Cloud
     freeform:
-      Travail en concert avec des équipes de développement dans la
-      création des pipelines pour la compilation, analyse et livraison
-      des logiciels. Déploiement des pipelines avec CircleCI, GitLab, Drone,
-      GitHub Actions, BitBucket et Jenkins. Soutien dans la transition
-      vers des flux de travail git agiles. Mise en œuvre des outils
-      des pipelines tels que plugins, images Docker, etc. Déploiement
-      sur divers fournisseurs nuage comme Amazon, DigitalOcean,
-      Linode, Hetzner.
+      AWS (organisations multi-comptes, SOC 2), IBM Cloud / SoftLayer, Cloudflare.
 
-  # - title: Technologies
-  #   ranked:
-  #     - name: [Spanish]
-  #       stars: 5
-  #     - name: [Java, Python, PHP, Git]
-  #       stars: 4
-  #     - name: [HTML/CSS3, Javascript]
-  #       stars: 3
+  - title: Observabilité
+    freeform:
+      Datadog, Splunk, OpenSearch, FluentBit, Grafana, CloudWatch.
+
+  - title: Fiabilité
+    freeform:
+      Gestion des incidents, analyse des causes racines, conception des alertes.
+
+  - title: CI/CD et GitOps
+    freeform:
+      ArgoCD, GitHub Actions, GitLab CI, CircleCI.
+
+  - title: Sécurité et accès
+    freeform:
+      Teleport, SSO, IAM, SOC 2 Type II.
+
+  - title: Systèmes
+    freeform:
+      Linux, Freeswitch, Redis, ProxySQL, Traefik, Bash, Python.
 
   - title: Langues
     languages:
@@ -45,7 +40,7 @@ content:
       - name: Anglais
         proficiency: Avancé
         certification: TOEFL
-      - name: French
+      - name: Français
         proficiency: Avancé
         certification: DELF B1
       - name: Catalan

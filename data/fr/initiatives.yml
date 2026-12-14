@@ -7,3 +7,11 @@ source:
     description:
       Bourse dans le cadre du «Programme des futurs leaders dans les
       Amériques» (PFLA) du gouvernement du Canada.
+
+  - title: Plateforme auto-hébergée (mau.ro)
+    place: Projet personnel
+    date: 2026
+    description:
+      Cluster k3s mono-nœud hébergeant la messagerie (Stalwart, avec stockage S3 et OpenLDAP), Gitea et Vaultwarden.
+      Traefik gère le TLS (ACME DNS-01), Tailscale l'accès, et chaque service est une release Helm.
+      Migré depuis Docker Compose, avec des runbooks documentés.
