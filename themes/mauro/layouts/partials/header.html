@@ -1,10 +1,10 @@
 <div class="container">
 <nav class="navbar navbar-expand navbar-light">
-  <a class="navbar-brand" href="{{ .Site.BaseURL }}" aria-label="Home"><i class="fa fa-home"></i></a>
+  <a class="navbar-brand" href="{{ "/" | relLangURL }}" aria-label="Home"><i class="fa fa-home"></i></a>
   <ul class="navbar-nav mr-auto">
     {{ if .Site.Menus.main }}
     {{ range sort .Site.Menus.main }}
-    <li class="nav-item"><a class="nav-link" href="{{ .URL }}">{{ .Name | upper }}</a></li>
+    <li class="nav-item"><a class="nav-link" href="{{ .URL | relLangURL }}">{{ .Name | upper }}</a></li>
     {{ end }}
     {{ end }}
   </ul>
@@ -13,7 +13,7 @@
     {{ $currLang := .Language.Lang }}
     {{ range .AllTranslations }}
     <li class="nav-item">
-      <a class="nav-link {{if eq .Language.Lang $currLang }}active{{ end }}" href="{{ .Permalink }}" hreflang="{{ .Language.Lang }}">{{ .Language.Lang }}</a>
+      <a class="nav-link {{if eq .Language.Lang $currLang }}active{{ end }}" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ .Language.Lang }}</a>
     </li>
     {{ end }}
   </ul>

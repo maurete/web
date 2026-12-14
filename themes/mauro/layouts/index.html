@@ -5,7 +5,7 @@
       <section id="about">
         <div class="container">
         <div class="avatar">
-          <img class="rounded-circle" src="{{ .Sites.First.BaseURL }}img/{{ .Site.Params.avatar }}" alt="{{ .Site.Params.author }}">
+          <img class="rounded-circle" src="{{ printf "img/%s" .Site.Params.avatar | relURL }}" alt="{{ .Site.Params.author }}">
         </div>
 	{{ $data := index .Site.Data .Site.Language.Lang }}
 	{{ with $data.home }}

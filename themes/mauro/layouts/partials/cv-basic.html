@@ -1,5 +1,5 @@
 <header class="three columns cv-basic">
-  <img src="{{ .Sites.First.BaseURL }}img/{{ .Site.Params.avatar }}" class="me" alt="{{ .Site.Params.author }}">
+  <img src="{{ printf "img/%s" .Site.Params.avatar | relURL }}" class="me" alt="{{ .Site.Params.author }}">
   <h1>{{ .Site.Params.author }}</h1>
   {{ $lang := .Site.Language.Lang }}
   <p class="no-print">
