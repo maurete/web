@@ -2,5 +2,6 @@ content:
   - DevOps engineer and team lead with 14 years running production infrastructure, focused on SRE and Platform Engineering.
   - I build platforms that let developers ship on their own, with Kubernetes, GitOps (ArgoCD), infrastructure as code (Terraform, Ansible) and SSO-based access.
     I keep them reliable with clear observability, alerts worth acting on, and incident reviews that lead to real fixes.
-  - I decide what to fix from data, using metrics, root-cause analysis and cost per unit of capacity, and I'm at home with demanding real-time workloads such as telephony.
+  - "I care about what infrastructure costs to run: I automate away the manual work that wears teams down, and leave systems easier to run than I found them.
+    I'm comfortable with workloads that don't forgive mistakes, like real-time telephony."
   - I work in Spanish, English and French.
