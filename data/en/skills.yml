@@ -3,7 +3,7 @@ name: Skills and Languages
 content:
   - title: Containers & orchestration
     freeform:
-      Kubernetes (IKS, k3s), Helm, ArgoCD, Docker, Amazon ECS.
+      Kubernetes, Helm, Docker, Amazon ECS.
 
   - title: Infrastructure as Code
     freeform:
@@ -11,7 +11,7 @@ content:
 
   - title: Cloud
     freeform:
-      AWS (multi-account organizations, SOC 2), IBM Cloud / SoftLayer, Cloudflare.
+      AWS, IBM Cloud, Cloudflare.
 
   - title: Observability
     freeform:
@@ -29,9 +29,9 @@ content:
     freeform:
       Teleport, SSO, IAM, SOC 2 Type II.
 
-  - title: Systems
+  - title: Others
     freeform:
-      Linux, Freeswitch, Redis, ProxySQL, Traefik, Bash, Python.
+      Linux, Redis, ProxySQL, Traefik, Bash, Python.
 
   - title: Languages
     languages:

@@ -1,13 +1,9 @@
 ---
 name: Hobbies
 items:
-  - name: Language nerd
-    desc: passionate about learning languages.
-  - name: Cooking
-    desc: always trying to perfect some recipe.
-  - name: Gardening
-    desc: I appreciate plants as a lifeform.
-  - name: Biking
-    desc: my favorite means of transportation.
-  - name: Running
-    desc: a great way for activating body and mind.
+  - name: Languages
+    desc: always learning a new one; currently German.
+  - name: Dancing
+    desc: choreography classes since 2022.
+  - name: Running and biking
+    desc: how I clear my head, and how I get around the city.
