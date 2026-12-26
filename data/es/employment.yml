@@ -2,76 +2,56 @@
 name: Experiencia laboral
 source:
 
-  - prof: Ingeniero DevOps
-    place: Optic Power, Puerto Rico (remoto)
-    time: 2021-actualidad
-    description:
-      Configuración y migración de infraestructura AWS (VPC,
-      Elasticsearch, Aurora, S3, SSM, IAM, etc.) para aplicaciones
-      Serverless desarrolladas en Node.js. Toda la infraestructura
-      escirta como código terraform y automatizada mediante pipelines
-      de CircleCI. Containerización de aplicaciones PHP "legacy" y
-      despliegue en Amazon ECS. Creación y optimización de pipelines
-      CircleCI para efectuar testing, builds y despliegues. Migración
-      de pipelines de BitBucket a CircleCI.
+  - prof: DevOps Technical Leader
+    place: Layer7.mx, México (remoto)
+    time: ago. 2025 - actualidad
+    description: |
+      * Lidero el equipo DevOps/Infraestructura de 4 personas, responsable de la infraestructura de una plataforma VoIP distribuida (Freeswitch, un backend distribuido en Erlang, Redis, ProxySQL) sobre IBM Cloud Kubernetes Service.
+      * Evolucioné la plataforma Kubernetes para hacerla más elástica y tolerante a fallos.
+      * Implementé ArgoCD para despliegues GitOps autoservicio en toda la flota de Kubernetes.
+      * Reemplacé los bastiones heredados por acceso SSO a clusters y hosts con Teleport, con control de acceso más granular.
+      * Construí la observabilidad y las alertas con Datadog, y una arquitectura de logs con FluentBit, Splunk y OpenSearch, enfocada en reducir el ruido de alertas y mejorar el MTTR.
+      * Implementé una gestión formal de incidentes: investigación, RCA y cambios en la infraestructura y los procedimientos para evitar que se repitan.
+      * Introduje operaciones asistidas por IA: integraciones de Claude con Datadog, Jira y Notion para agilizar la gestión de incidentes y proyectos.
 
-  - prof: Infrastructura en la nube AWS / DevOps y automatización
-    place: Startup de videojuegos móviles, Estados Unidos (remoto)
-    time: 2020-actualidad
-    description:
-      Arquitectura y mantenimiento de la infraestructura en la nube
-      AWS (Amazon) para el backend de un videojuego de rol. El backend
-      abarca servicios API escritos en Python y Prolog en entornos
-      local, test, stage y producción. Mi misión es asegurar la
-      fiabilidad de estos servicios y su infraestructura.
-      Implementación de pipelines para la construccción de imágenes
-      inmutables (Docker, AMIs con Packer) y para el despliegue de las
-      mismas. Toda la infraestructura es gestionada como código
-      Terragrunt/Terraform.
+  - prof: Sr. DevOps Engineer
+    place: Layer7.mx, México (remoto)
+    time: jun. 2023 - ago. 2025
+    description: |
+      * Planifiqué y lideré la migración de una carga de telefonía distribuida en servidores bare-metal a Kubernetes en producción, incluyendo servicios de telefonía, backend, aprovisionamiento NFS para volúmenes compartidos heredados, ProxySQL y VoIPMonitor. Se convirtió en el cluster de la empresa con mejor costo por unidad de capacidad.
+      * Introduje Terraform para infraestructura como código y Ansible para la operación automatizada de servidores.
+      * Containericé servicios y estandaricé los agentes de monitoreo y el envío de logs en IBM Cloud Classic (SoftLayer) y AWS.
 
-  - prof: Ingeniero DevOps / Administrador de sistemas
-    place: Universidad Nacional del Litoral (Rectorado), Santa Fe,
-           Argentina
-    time: 2012-2021
-    description:
-      Parte del equipo de infraestructura. Administración de servicios
-      para toda la universidad abarcando unos 35k alumnos, personal y
-      público en general. Entorno virtual en premisas de unas 400
-      instancias. Instalación y mantenimiento de servicios tales como
-      directorio LDAP, servidor de coreo electrónico y servidores web
-      de frontend para toda la red. Impulsé la migración a
-      infraestructura como código, actualmente a cargo del diseño y la
-      implementación de pipelines de entrega continua trabajando en
-      conjunto con los equipos de desarrollo.
+  - prof: Sr. DevOps Engineer
+    place: Code Power, Puerto Rico (remoto)
+    time: mar. 2021 - jun. 2023
+    description: |
+      * Ingeniero principal en la implementación de SOC 2 Type II, reforzando la seguridad de la infraestructura AWS.
+      * Automaticé la gestión de la infraestructura con Terraform y GitHub Actions.
+      * Control de acceso con Teleport usando SSO, mediante instancias efímeras automatizadas con Terraform.
+      * Responsable de la infraestructura de AWS, Cloudflare, FusionAuth, SendGrid y Metabase.
+      * Lideré la transición de una única cuenta AWS a una organización multicuenta por propósito.
+      * Antes: operé infraestructura serverless en AWS para aplicaciones Node.js, containericé aplicaciones PHP heredadas en Amazon ECS y migré la CI de Bitbucket a CircleCI.
 
-  - prof: Consultoría DevOps
-    place: 4r Soluciones S.R.L., Santa Fe, Argentina
-    time: 2019-2020
-    description:
-      El objetivo de la consultoría fue agilizar la entrega del
-      software a los clientes mediante prácticas y herramientas
-      estandarizadas y confiables. La solución implementada abarcó la
-      dockerización del software para asegurar uniformidad entre los
-      entornos. También implicó la formación a los equipos de
-      desarrollo con el objetivo de generar un entendimiento común,
-      tanto del flujo de trabajo en git como del funcionamiento y
-      aplicación de las pipelines.
+  - prof: Cloud Architect / DevOps Engineer
+    place: Freelance, Estados Unidos (remoto)
+    time: oct. 2020 - dic. 2022
+    description: |
+      * Diseñé la infraestructura AWS del backend de un videojuego de rol para móviles (APIs en Python y Prolog), íntegramente en Terragrunt y Terraform.
+      * Construí pipelines de imágenes inmutables (Docker, AMIs con Packer) y despliegues automatizados.
 
-  - prof: Curso de programación en PHP
-    place: Facultad de Ingeniería y Ciencias Hídricas - UNL, Santa Fe,
-           Argentina
-    time: 2014
-    description:
-      Dicté un curso de programación aplicada usando el framework PHP
-      Symfony. El contenido abarcó sistemas de versionado, patrón MVC,
-      ruteo, plantillas, controladores y despliegue de aplicaciones
-      PHP.
-
-  - prof: Soporte técnico a usuarios de la red local
+  - prof: Ingeniero DevOps / Administrador de sistemas Linux
     place: Universidad Nacional del Litoral, Santa Fe, Argentina
-    time: 2008 to 2011
-    description:
-      Éste fue mi primer trabajo, consistente en resolver problemas de
-      los usuarios en entornos tanto GNU/Linux como Windows. Nuestro
-      mayor logro fue migrar la totalidad de las estaciones de trabajo
-      Windows a GNU/Linux.
+    time: mar. 2012 - mar. 2021
+    description: |
+      * Equipo central de infraestructura para 35.000 estudiantes y personal, con ~400 VMs on-premises.
+      * Lideré la adopción de configuración como código con Ansible, y de GitLab CI/CD con flujos de trabajo por feature branches.
+      * Operé servicios de alta disponibilidad con Consul y Traefik, además de LDAP, correo y frontends web.
+
+  - prof: Experiencia anterior
+    place: Santa Fe, Argentina
+    time: 2008 - 2020
+    description: |
+      * Build & Release Engineer, 4r Soluciones (2019-2020): diseñé un flujo de build, análisis y despliegue basado en pipelines (Bitbucket Pipelines, SonarQube, staging con Docker, registry privado) para equipos de React, Vue, WordPress, Symfony y Laravel.
+      * Docente de PHP/Symfony, FICH-UNL (2014).
+      * Soporte informático, Universidad Nacional del Litoral (2008-2011).

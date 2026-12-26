@@ -1,42 +1,37 @@
 ---
 name: Habilidades e idiomas
 content:
-  - title: Administración de sistemas
+  - title: Contenedores y orquestación
     freeform:
-      Gestión de entornos GNU/Linux en servidores, redes y estaciones
-      de trabajo; instalación y mantenimiento de servidores web y
-      proxy reverso, servidores de aplicación Java, bases de datos,
-      servicios de mail y de directorio LDAP. Scripting en Bash y
-      Python.
+      Kubernetes (IKS, k3s), Helm, ArgoCD, Docker, Amazon ECS.
 
-  - title: Ingeniería de fiabilidad
+  - title: Infraestructura como código
     freeform:
-      Creación y mantenimiento de infraestructura como código usando
-      Terraform/Terragrunt, Ansible, Vagrant; generación de imágenes
-      inmutable con Docker y Packer; recolección y agregado de logs
-      con Graylog; recolección y reporte de métricas con InfluxDB,
-      Prometheus, Grafana y Zabbix.
-      # orquestación con Kubernetes y Docker Swarm;
+      Terraform, Terragrunt, Ansible, Packer.
 
-  - title: DevOps y entrega continua
+  - title: Cloud
     freeform:
-      Trabajo en conjunto con equipos de desarrollo en el diseño de
-      pipelines para la compilación, testeo y entrega del
-      software. Implementación de pipelines con CircleCI, GitLab, Drone, GitHub
-      Actions, BitBucket y Jenkins.  Buen comunicador, dando soporte a
-      la transición hacia flujos de trabajo git más ágiles.
-      Implementación de herramientas accesorias a las pipelines
-      (plugins, imágenes Docker, etc).  Despliegue en infraestructuras
-      cloud diversas incluyendo Amazon, Linode, DigitalOcean, Hetzner.
+      AWS (organizaciones multicuenta, SOC 2), IBM Cloud / SoftLayer, Cloudflare.
 
-  # - title: Technologies
-  #   ranked:
-  #     - name: [Spanish]
-  #       stars: 5
-  #     - name: [Java, Python, PHP, Git]
-  #       stars: 4
-  #     - name: [HTML/CSS3, Javascript]
-  #       stars: 3
+  - title: Observabilidad
+    freeform:
+      Datadog, Splunk, OpenSearch, FluentBit, Grafana, CloudWatch.
+
+  - title: Fiabilidad
+    freeform:
+      Gestión de incidentes, análisis de causa raíz, diseño de alertas.
+
+  - title: CI/CD y GitOps
+    freeform:
+      ArgoCD, GitHub Actions, GitLab CI, CircleCI.
+
+  - title: Seguridad y acceso
+    freeform:
+      Teleport, SSO, IAM, SOC 2 Type II.
+
+  - title: Sistemas
+    freeform:
+      Linux, Freeswitch, Redis, ProxySQL, Traefik, Bash, Python.
 
   - title: Idiomas
     languages:

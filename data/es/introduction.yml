@@ -1,8 +1,7 @@
----
 content:
-  - Ingeniero DevOps / Administrador de sistemas con experiencia en
-    gestión de la infraestructura en entornos diversos. Actualmente,
-    mi trabajo se enfoca en SRE (ingeniería de fiabilidad) y entrega
-    continua del software, trabajando en conjunto con los equipos de
-    desarrollo en el diseño y la implementación de soluciones
-    automáticas para la entrega del software en forma rápida y fiable.
+  - Ingeniero DevOps y líder de equipo con 14 años operando infraestructura en producción, enfocado en SRE e Ingeniería de Plataformas.
+  - Construyo plataformas que permiten a los equipos de desarrollo desplegar de forma autónoma, con Kubernetes, GitOps (ArgoCD), infraestructura como código (Terraform, Ansible) y acceso basado en SSO.
+    Las mantengo confiables con buena observabilidad, alertas que realmente ameritan acción y revisiones de incidentes que terminan en soluciones concretas.
+  - "Me importa cuánto cuesta operar la infraestructura: automatizo el trabajo manual que desgasta a los equipos y dejo los sistemas más fáciles de operar de lo que los encontré.
+    Me siento cómodo con cargas de trabajo que no perdonan errores, como la telefonía en tiempo real."
+  - Trabajo en español, inglés y francés.

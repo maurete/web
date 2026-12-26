@@ -1,9 +1,6 @@
 name: Éducation
 source:
-  - title: Génie informatique
+  - title: Ingénieur en informatique (Ingeniero en Informática)
     univ: Universidad Nacional del Litoral
-    place: Santa Fe, Argentina
-    date: 2020
-    type: Projet final (toujours en cours)
-    description: Mise en œuvre des pratiques DevOps dans une
-                 organisation TI
+    place: Santa Fe, Argentine
+    date: 2021

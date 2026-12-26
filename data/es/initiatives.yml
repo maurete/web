@@ -7,3 +7,11 @@ source:
     description:
       Becado como parte del programa "Líderes emergentes en las
       Américas" (ELAP) del Gobierno de Canadá.
+
+  - title: Plataforma autoalojada (mau.ro)
+    place: Proyecto personal
+    date: 2026
+    description:
+      Cluster k3s de un solo nodo con correo (Stalwart, con almacenamiento S3 y OpenLDAP), Gitea y Vaultwarden.
+      Traefik gestiona TLS (ACME DNS-01), Tailscale el acceso, y cada servicio se despliega como release de Helm.
+      Migrado desde Docker Compose, con runbooks documentados.
